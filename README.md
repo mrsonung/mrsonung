@@ -1,5 +1,12 @@
 # 💫 About Me:
-- 🔭 I’m currently working on **Eventra - Smart Event Management Platform<br>- 🌱 I’m currently learning **MERN Stack, Authentication, Cloudinary & System Design<br>- 👯 I’m looking to collaborate on **Open Source & Full Stack Projects<br>- 💬 Ask me about **HTML, CSS, JavaScript, React, Node.js & MongoDB<br>- ⚡ Fun fact: **I love building projects that solve real-world problems
+🚀 Passionate Full Stack Web Developer & B.Tech CSE Student from India 🇮🇳
+💻 Building modern and impactful web applications using the MERN Stack
+🔭 Currently developing **Eventra** — a Smart Event Management Platform with Face Recognition, QR Verification & Real-Time Features
+🌱 Exploring Authentication Systems, Cloudinary Integration, Backend Architecture & System Design
+🤝 Open to collaborating on Open Source and innovative Full Stack projects
+💬 Ask me about React, JavaScript, Node.js, MongoDB, APIs & Responsive UI Design
+⚡ I enjoy turning real-world problems into scalable digital solutions
+
 
 
 ## 🌐 Socials:
